@@ -1,0 +1,15 @@
+constant: van-der-waerden-5-10
+bound: lower
+value: 13086046379
+kind: witness
+witness:
+  format: generator
+  file: van-der-waerden-5-10-lower-13086046379.py
+  output: coloring
+  output_sha256: c4053f9ee67d61c662806aa69db5e5e64ae8cf06fdafc2502d10bc4c35ae9e66
+  modulus: 126467
+submitted_by: akfldk1028
+date: 2026-12-22
+source: kim-2026
+notes: >-
+  Kim's product (kim-2026, Corollary 2.2) with the block of 11 on the 4-coloring of 1189640579 integers of van-der-waerden-4-10-lower-1189640580, as in van-der-waerden-5-10-lower-13086046370, but with the four colors of each residue's palette in another order, and 9 more integers: 7 before the start and 2 after the end, 13086046378 in all. The order of a palette doesn't matter for the product itself. It does for the spare integers: an integer of residue w mod 126467 = 11 x 11497 may take a color c that its column doesn't have when no 10-term progression mod 126467 through w lies in the residues where c occurs, which is the test by modulus. A random search over the orders (400 tried) kept the one with the most spare integers found greedily at both ends. Built with an AI agent (Claude).

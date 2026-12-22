@@ -1,0 +1,23 @@
+constant: cage-10-9
+bound: upper
+value: 100073
+kind: witness
+witness:
+  format: generator
+  file: cage-10-9-upper-100073.py
+  output: sparse6
+  output_sha256: "3f653ffbc64d551123d64834e91076680ad8443b3feb2e96fd088586d048a5cd"
+  automorphisms: true
+submitted_by: calderaprime
+date: 2026-12-22
+notes: >-
+  An arc-transitive coset graph of G = PSL(2,229), of order 6004380, given by 2x2 matrices modulo 229 up to scalars.
+  X = [1,0;0,228] and Y = [1,1;103,28] satisfy X^2 = Y^3 = (XY)^5 = 1 and generate a subgroup A isomorphic to A5, of order 60;
+  T = [1,195;162,228] is an involution, and A and T A T intersect in a subgroup of order 6. The vertices are the 100073 cosets
+  gA, and gA is joined to g a T A for a in A, which gives 60/6 = 10 neighbours. The generator prints the left multiplications by
+  X, Y and T as automorphisms; they generate G, which is transitive on the vertices, so the checker searches from one vertex.
+  Two independent programs, which build the graph from the three matrices and by a different naming of the cosets, find it
+  simple, connected, 10-regular and of girth exactly 9 (one of them by a breadth-first search from every vertex), and check the
+  automorphisms. Found by Claude (Sonnet 5.6), an AI agent, by testing the coset graphs of PSL(2,p) and PGL(2,p) for primes p up
+  to 241 whose vertex stabiliser is A4, S4, A5, cyclic or dihedral. The generator uses only the standard library, takes about
+  38 s and prints 3.3 MB.

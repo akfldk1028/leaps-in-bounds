@@ -1,0 +1,12 @@
+constant: van-der-waerden-6-6
+bound: lower
+value: 2531180
+kind: witness
+witness:
+  format: coloring
+  file: van-der-waerden-6-6-lower-2531180.txt.xz
+  modulus: 2238
+submitted_by: akfldk1028
+date: 2026-12-22
+notes: >-
+  The coloring of van-der-waerden-6-6-lower-2531179 (IRSI's product of a block of 2238 and a 2-coloring of 1131 integers) with one more integer at the start, of color 2: no 6-term progression mod 2238 through its residue lies in the residues where color 2 occurs, and it is the only integer of that color in its column. 2531179 integers. Checked by modulus 2238; every progression through the new integer was also tested directly. Built with an AI agent (Claude).

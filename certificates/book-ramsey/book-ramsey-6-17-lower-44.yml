@@ -1,0 +1,13 @@
+constant: book-ramsey-6-17
+bound: lower
+value: 44
+kind: witness
+witness:
+  format: graph6
+  data: 'jQIURIquRXEqeqRXRCmWdXaUrCIrCHXaEUW@QrGHJK_aUX@aUP@pJ?_kQoGHaV@@mCAFT[GcM`[GcM_mDQFOJ`S`{`[IcLaDpiOuCJfS_kCJfSakADriPUO`WydTeCIFSykwOg\Pipo`OybT_?@~~_??'
+submitted_by: akfldk1028
+date: 2026-12-22
+notes: >-
+  A graph on 43 vertices in which the ends of every edge have at most 5 common neighbours
+  and the ends of every non-edge at most 16 common non-neighbours. Found by tabu search over
+  edge orbits of a cyclic permutation group (ansatz c14x3+1), minimising excess codegrees. Found by Claude, an AI agent.

@@ -5,7 +5,10 @@ kind: witness
 witness:
   format: graph6
   data: 'vCO__QCO`ADVdUqj[iRdQmSH[gT[_QmOIjcAT[_SBU]WEK{WEK{kBE[Z?peBWMKoL`wr?ZBpe?ZBpe?Lhwb?B]]?obDOSzIK\@RkSWYAfWSXY?fWIKlARkAbJPcxCSPYKfGpODiq[`a_J\ch@agJ\cH?pSDmqC`YuWIIG^JUr@PTB{lRKDDsMxYEXIJgXXYEXINgPkkBMdFs?jJ_qhP|?LX[EDINg@tcoWSg}_DjH_wh@|?LjH_gh`|?G'
-submitted_by: cmx-zju
+submitted_by:
+  github: cmx-zju
+  name: Mingxun Chen
+  affiliation: ZJUVAI
 date: 2026-12-21
 notes: >-
   We found this coloring with AI assistance in Math Witness (EG26-20).

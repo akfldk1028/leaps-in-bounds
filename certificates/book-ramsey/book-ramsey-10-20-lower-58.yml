@@ -1,0 +1,13 @@
+constant: book-ramsey-10-20
+bound: lower
+value: 58
+kind: witness
+witness:
+  format: graph6
+  data: 'xlthgsL`iEsLSLiEi`hSLDOsI`kI`mDOt`SLkI`mBAjKEDUkEDSuBAgL_oiDkEDOUoWTAl_oaAl_oqDUoWX@TkEMOIl_rq?iuB^G@TkF}O`TkF}Ooiu@~GKIl_^q@`TkR}OEDUpNx?KIla^q?KIla^qCEDU`Nx@LIY]P[ahhRPqJcQedLVGmODLIYmP[_dLIWmP[gQedKVGm[ShhRDqJfEdLIGmP\wYSsgaxDv_shhXDqJNCshhXDqINF~~~_????????N~~~?@'
+submitted_by: akfldk1028
+date: 2026-12-22
+notes: >-
+  A graph on 57 vertices in which the ends of every edge have at most 9 common neighbours
+  and the ends of every non-edge at most 19 common non-neighbours. Found by tabu search over
+  edge orbits of a cyclic permutation group (ansatz c22x2+h1+2), minimising excess codegrees. Found by Claude, an AI agent.

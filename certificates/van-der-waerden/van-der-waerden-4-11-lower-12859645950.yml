@@ -1,0 +1,15 @@
+constant: van-der-waerden-4-11
+bound: lower
+value: 12859645950
+kind: witness
+witness:
+  format: generator
+  file: van-der-waerden-4-11-lower-12859645950.py
+  output: coloring
+  output_sha256: 7f8b1216c0a5b84d5176ffee6a88a735056155f6309f86e1327f99d7dd4fc512
+  modulus: 66307
+submitted_by: akfldk1028
+date: 2026-12-22
+source: kim-2026
+notes: >-
+  Kim's product (kim-2026, Theorem 2.1) with the block of 61 (quartic classes: integer 61x + u takes one of the three colors other than the class of u, by the color of x) on the 3-coloring of 210813868 integers of van-der-waerden-3-11-lower-210813869, which is one integer longer than the 3-coloring behind kim-2026's W(4,11) > 61 x 210813867, and one more integer at the end: residue 0 mod 61 can take the color it leaves out, since every 11-term progression mod 61 still meets the other residues of that class. 12859645949 integers. The modulus 66307 = 61 x 1087 makes each column the 2-coloring of van-der-waerden-2-11-lower-193942 with its colors renamed. Follows from the theorem and that certificate; built with an AI agent (Claude).
