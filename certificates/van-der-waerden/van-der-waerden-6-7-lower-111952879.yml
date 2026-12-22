@@ -1,0 +1,12 @@
+constant: van-der-waerden-6-7
+bound: lower
+value: 111952879
+kind: witness
+witness:
+  format: coloring
+  file: van-der-waerden-6-7-lower-111952879.txt.xz
+  modulus: 30233
+submitted_by: akfldk1028
+date: 2026-12-22
+notes: >-
+  The coloring of van-der-waerden-6-7-lower-111952849 (Blankenship, Cummings and Taranchuk's product with p = 7 applied twice to the 4-coloring of van-der-waerden-4-7-lower-2284753) with 15 more integers at each end, 111952878 in all. At the right: 14 integers that are the product of the two spare integers of the 5-coloring (classes 0 and 1 mod 7 take the colors 0 and 1 they leave out), and one of class 0 mod 7 with color 0. At the left: 15 integers found by a greedy search that keeps the test by modulus: a new integer of residue u mod 30233 may take color c when no 7-term progression mod 30233 through u lies in the residues where c occurs, and its column has no progression through it. Every progression through a new integer was also tested directly. Built with an AI agent (Claude).

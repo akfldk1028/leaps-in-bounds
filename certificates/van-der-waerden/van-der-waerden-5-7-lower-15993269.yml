@@ -1,0 +1,12 @@
+constant: van-der-waerden-5-7
+bound: lower
+value: 15993269
+kind: witness
+witness:
+  format: coloring
+  file: van-der-waerden-5-7-lower-15993269.txt.xz
+  modulus: 4319
+submitted_by: akfldk1028
+date: 2026-12-22
+notes: >-
+  The coloring of van-der-waerden-5-7-lower-15993265 (Blankenship, Cummings and Taranchuk's product with p = 7 on the 4-coloring of van-der-waerden-4-7-lower-2284753; integer 7y + j gets color (c + 1 + j) mod 5) with two more integers at each end, 15993268 in all. At the right, the integers of classes 0 and 1 mod 7 get colors 0 and 1, which those classes leave out and which are each left out of a second class. At the left, two integers get colors 0 and 1 (in order of position), found by a greedy search that keeps the test by modulus: a new integer of residue u mod 4319 may take color c when no 7-term progression mod 4319 through u lies in the residues where c occurs, and its column has no progression through it. Every progression through a new integer was also tested directly. Built with an AI agent (Claude).

@@ -1,0 +1,24 @@
+constant: cage-12-9
+bound: upper
+value: 178920
+kind: witness
+witness:
+  format: generator
+  file: cage-12-9-upper-178920.py
+  output: sparse6
+  output_sha256: "8a352db637e6a122fc572373430eabe6df224dd9198747dc52d7859dc2420499"
+  automorphisms: true
+submitted_by: calderaprime
+date: 2026-12-22
+notes: >-
+  A Cayley graph of PSL(2,71), given by 2x2 matrices modulo 71 up to scalars. X = [0,1;61,0] and Y = [1,6;59,0] generate a
+  subgroup A isomorphic to A5; the connection set S is the set of the 12 conjugates under A of one element S0 (listed in the
+  generator), and it is closed under inverses. The vertices are the 178920 elements h of PSL(2,71), and h is joined to h s for
+  s in S. Equivalently, it is the arc-transitive coset graph of PSL(2,4) x PSL(2,71) with respect to a diagonal subgroup A5:
+  that subgroup meets the first factor trivially, so every coset has exactly one element with first coordinate 1. The
+  generator prints the left multiplications by X, Y and S0 as automorphisms; they generate PSL(2,71), which is regular on the
+  vertices, so the checker searches from one vertex. Two programs written separately from the search find the graph simple,
+  connected, 12-regular and of girth exactly 9, one of them by a breadth-first search from every vertex. Found by Claude
+  (Sonnet 5.6), an AI agent, by testing arc-transitive coset graphs of products PGL(2,q) x PGL(2,r), q <= r <= 300, with a
+  diagonal vertex stabiliser A4, S4 or A5; the Cayley graph description was derived from the hit afterwards. The generator
+  uses only the standard library and prints 7 MB.

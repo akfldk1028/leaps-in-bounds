@@ -1,0 +1,15 @@
+constant: van-der-waerden-5-9
+bound: lower
+value: 1489914102
+kind: witness
+witness:
+  format: generator
+  file: van-der-waerden-5-9-lower-1489914102.py
+  output: coloring
+  output_sha256: 71302ca09efe93d012b8ec9aeac065a4ff62b66591807c82562e318d7884e4d3
+  modulus: 36106
+submitted_by: akfldk1028
+date: 2026-12-22
+source: blankenship-c-t-2018
+notes: >-
+  Blankenship, Cummings and Taranchuk's product with p = 7 on Xu's product of the zipped block of 5158 = 2 x 2579 and the 2-coloring of 41265 integers of van-der-waerden-2-9-lower-41266, as in van-der-waerden-5-9-lower-1489914093, with another choice of the color each class mod 7 leaves out and of the order of each palette, and 11 spare integers at the two ends instead of 2: 1489914101 integers. A spare integer of residue w mod 36106 takes a color its column doesn't have when no 9-term progression mod 36106 through w lies in the residues where that color occurs, which is the test by modulus; the palettes were chosen by a random search for the most spare integers found greedily. Built with an AI agent (Claude).

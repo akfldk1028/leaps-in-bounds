@@ -1,0 +1,21 @@
+constant: cage-10-10
+bound: upper
+value: 130814
+kind: witness
+witness:
+  format: generator
+  file: cage-10-10-upper-130814.py
+  output: sparse6
+  output_sha256: "110d026a18448e010a0e1227bcd732e8a353901b8e493d056dde9f4c3ae39af6"
+submitted_by: akfldk1028
+date: 2026-12-22
+notes: >-
+  A 10-regular graph of girth 10 on 130814 vertices. Start from the 10-regular graph of girth 11 on 132811 vertices
+  printed by the generator of the certificate cage-10-11-upper-132811 (an excision of the incidence graph of H(9)), which
+  this generator runs unchanged. 1931 times, a vertex (1865 times) or the two ends of an edge (66 times) were deleted and
+  the neighbours left with one edge missing were joined in pairs, any two of them. An excision was kept only if a search
+  from both ends of every new edge found no path of length at most 8 between them other than the edge, so every cycle
+  through a new edge has length at least 10; the other cycles are cycles of the base graph. The remaining vertices are
+  renumbered in increasing order. Unlike the bipartite edge-bijection splices of the previous record, the pairs are not
+  required to keep a bipartition, which is what lets single vertices be deleted. The deleted vertices and the new edges
+  are listed in the generator. Found by a randomized greedy search by Claude, an AI agent.
