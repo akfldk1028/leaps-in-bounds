@@ -1,0 +1,21 @@
+constant: cage-12-10
+bound: upper
+value: 351372
+kind: witness
+witness:
+  format: generator
+  file: cage-12-10-upper-351372.py
+  output: sparse6
+  output_sha256: "a316bf784522ff54e1c38a5b7afb517099b89cbde387213ade1bf76acaae82d7"
+submitted_by: akfldk1028
+date: 2026-12-22
+notes: >-
+  A 12-regular graph of girth 10 on 351372 vertices. Start from the 12-regular graph of girth 11 on 354253 vertices
+  printed by the generator of the certificate cage-12-11-upper-354253 (an excision of the incidence graph of H(11)), which
+  this generator runs unchanged. 2786 times, a vertex (2691 times) or the two ends of an edge (95 times) were deleted and
+  the neighbours left with one edge missing were joined in pairs, any two of them. An excision was kept only if a search
+  from both ends of every new edge found no path of length at most 8 between them other than the edge, so every cycle
+  through a new edge has length at least 10; the other cycles are cycles of the base graph. The remaining vertices are
+  renumbered in increasing order. Unlike the bipartite edge-bijection splices of the previous record, the pairs are not
+  required to keep a bipartition, which is what lets single vertices be deleted. The deleted vertices and the new edges
+  are listed in the generator. Found by a randomized greedy search by Claude, an AI agent.

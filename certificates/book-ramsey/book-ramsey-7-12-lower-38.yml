@@ -1,0 +1,13 @@
+constant: book-ramsey-7-12
+bound: lower
+value: 38
+kind: witness
+witness:
+  format: graph6
+  data: 'dCrfbo{jQlTWT[imYjbT{lRpYfbBGT`CNWPBZAGXkG`bWPBBWPB`kG`wXAW[WWYdPd`iSbZ@SwbZDS[PLaiNCBWibW_ZdOXa`iT`bFBSjB?F~~w?'
+submitted_by: akfldk1028
+date: 2026-12-22
+notes: >-
+  A graph on 37 vertices in which the ends of every edge have at most 6 common neighbours
+  and the ends of every non-edge at most 11 common non-neighbours. Found by tabu search over
+  edge orbits of a cyclic permutation group (ansatz c9x4+1r), minimising excess codegrees. Found by Claude, an AI agent.

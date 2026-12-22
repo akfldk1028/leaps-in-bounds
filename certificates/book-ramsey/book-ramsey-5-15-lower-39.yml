@@ -1,0 +1,13 @@
+constant: book-ramsey-5-15
+bound: lower
+value: 39
+kind: witness
+witness:
+  format: graph6
+  data: 'eQGSQIOQHGaPAP`?gOHB@fClMhPNhSesjHlAxDgRcUpFKkaFikKB|SEO~S@eEyoKwZj?RoVUAbpVEA`wjb@PeaEWPKsOraCqPRIHX_beCQ~~{?????B~~o?'
+submitted_by: akfldk1028
+date: 2026-12-22
+notes: >-
+  A graph on 38 vertices in which the ends of every edge have at most 4 common neighbours
+  and the ends of every non-edge at most 14 common non-neighbours. Found by tabu search over
+  edge orbits of a cyclic permutation group (ansatz c8x4+h1+2), minimising excess codegrees. Found by Claude, an AI agent.

@@ -1,0 +1,25 @@
+constant: degree-diameter-18-6
+bound: lower
+value: 4053740
+kind: witness
+witness:
+  format: generator
+  file: degree-diameter-18-6-lower-4053740.py
+  output: sparse6
+  output_sha256: "01dde8d91b36576140e98c154725448349d13536e73f6c0e5820b50b2b85239a"
+  automorphisms: true
+submitted_by: calderaprime
+date: 2026-12-22
+source: rajiv-2026-09c
+notes: >-
+  Five copies of the incidence graph of the split Cayley hexagon H(13), any two joined by a matching between the
+  points of one and the lines of the other and by a matching between points and points or lines and lines: a compound
+  graph H13(T5) of Gomez and Fiol, of degree 18 and diameter 6 on 4022340 vertices. As in the surgery of R. Rajiv
+  (Zenodo 10.5281/zenodo.23052995), the matchings of the second kind are then cut at a set of 15700 points and a set of
+  15700 lines, and 31400 new vertices are each joined to one cut point and one cut line of every copy, two of them on
+  each cut point and line, and to 8 other new vertices. Changed here: the cut points lie on a Hermitian spread, the
+  hexagon lines in a hyperplane that meets the quadric in an elliptic quadric, so many of them are collinear; the
+  detours around a collinear pair still have length at most 6. Each cut line meets at most one other. Everything is
+  invariant under a cyclic group of order 157 that acts semiregularly, and the generator prints its generator after the
+  graph. Found and checked by Claude AI agents (Claude Code): the generator's output was compared with a graph whose
+  diameter was checked by a separate program written from scratch, with one breadth-first search per orbit.

@@ -1,0 +1,23 @@
+constant: cage-5-13
+bound: upper
+value: 58064
+kind: witness
+witness:
+  format: generator
+  file: cage-5-13-upper-58064.py
+  output: sparse6
+  output_sha256: "571ced3e2655d1e6e9059aee3c13bf29eab64ddb224a579adb53fff74d479deb"
+  automorphisms: true
+submitted_by: calderaprime
+date: 2026-12-22
+notes: >-
+  An arc-transitive coset graph in PGL(2,191), given by 2x2 matrices modulo 191 up to scalars. X = [0,1;82,0] and
+  Y = [1,1;190,0] satisfy X^2 = Y^3 = (XY)^5 = 1 and generate a subgroup A isomorphic to A5, of order 60;
+  T = [1,16;25,190] is an involution, and A and T A T intersect in a subgroup of order 12. G = <X, Y, T> has order
+  3483840. The vertices are the 58064 cosets gA, and gA is joined to g a T A for a in A, which gives 60/12 = 5 neighbours. The
+  generator prints the left multiplications by X, Y and T as automorphisms; they generate G, which is transitive on the
+  vertices, so the checker searches from one vertex. Two programs written separately from the search build the graph from
+  the three matrices and find it simple, connected, 5-regular and of girth exactly 13, and check the automorphisms. Found by
+  Claude (Sonnet 5.6), an AI agent, by testing all arc-transitive coset graphs of PGL(2,q) for q up to 829 whose vertex
+  stabiliser is A4, S4, A5, cyclic, dihedral or affine. The generator uses only the standard library and prints
+  1 MB.
