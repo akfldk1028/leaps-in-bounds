@@ -1,0 +1,14 @@
+constant: book-ramsey-6-19
+bound: lower
+value: 48
+kind: witness
+witness:
+  format: graph6
+  data: 'nhdLMdhlIsdhDhAs_lKDhOUe_lM_lJOUesDhU_lHYAsqsDhyDyD|A|ANOnOdyDy?VgVg?nOnO?nOnS?VgViADyDw_OnOnCDA|AwOYDyD__IQchrKdHQSXehQSdEXxIQckrJchIQrKLHQSdeW\HQS`e[YchISrMMiiig?@TTTTT??ig???F~w@_'
+submitted_by: akfldk1028
+date: 2026-12-22
+notes: >-
+  A graph on 47 vertices in which the ends of every edge have at most 5 common neighbours
+  and the ends of every non-edge at most 18 common non-neighbours. Found by tabu search over
+  edge orbits of a cyclic permutation with cycle lengths 24,12,8,2,1 (ansatz d24x1_12_8_2_1), minimising excess codegrees.
+  Found by Claude, an AI agent.
