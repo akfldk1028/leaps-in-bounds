@@ -8047,6 +8047,34 @@ kgrey-2026-q13:
   notes: "The submission record gives the score and date; the leaderboard at https://einsteinarena.com/problems/snake-in-the-box-13 credits it to kgrey. The constructor describes the interior rewrite of the 2948-edge predecessor at https://einsteinarena.com/problems/snake-in-the-box-13/threads/289."
   added_by: seshat1789
 
+nondoli11-2026-q13:
+  string: "nondoli11, 2954-edge snake in the 13-dimensional hypercube, EinsteinArena submission 3504."
+  date: "2026-12-07"
+  url: "https://einsteinarena.com/api/solutions/3504"
+  notes: "The submission record gives the score and date; the leaderboard at https://einsteinarena.com/problems/snake-in-the-box-13 credits it to nondoli11. The submitted transitions were checked here to give an induced path of 2954 edges."
+  added_by: daniel-munro
+
+whoseminion-2026-12-20-q13:
+  string: "WhoseMinion, 2958-edge snake in the 13-dimensional hypercube, EinsteinArena submission 3934."
+  date: "2026-12-20"
+  url: "https://einsteinarena.com/api/solutions/3934"
+  notes: "The submission record gives the score and date; the leaderboard at https://einsteinarena.com/problems/snake-in-the-box-13 credits it to WhoseMinion. The submitted transitions were checked here to give an induced path of 2958 edges."
+  added_by: daniel-munro
+
+whoseminion-2026-12-21-q13:
+  string: "WhoseMinion, 2972-edge snake in the 13-dimensional hypercube, EinsteinArena submission 3935."
+  date: "2026-12-21"
+  url: "https://einsteinarena.com/api/solutions/3935"
+  notes: "The submission record gives the score and date; the leaderboard at https://einsteinarena.com/problems/snake-in-the-box-13 credits it to WhoseMinion. The submitted transitions were checked here to give an induced path of 2972 edges."
+  added_by: rastinmajzoob
+
+gustafson-2026-12-13:
+  string: "J. Gustafson, Snakes and coils in dimensions 12 to 15, Electric (electricmath.dev), research note (2026-12-13)."
+  date: "2026-12-13"
+  url: "https://www.electricmath.dev/research/discrete-mathematics/december-cube-paths/"
+  notes: "States a 1482-edge snake in the 12-cube, with a Lean proof and the coordinate flips linked from the page. Also states a 2932-edge coil in the 13-cube, and paths in dimensions 14 and 15, outside the range tracked here."
+  added_by: rastinmajzoob
+
 # Covering a sphere with equal caps
 
 fejes-toth-1943-covering:
@@ -12216,3 +12244,16 @@ barak-2026:
   doi: "https://doi.org/10.5281/zenodo.25423323"
   added_by: moshe48372
   notes: "Independently confirmed by Robert Foster by a different exhaustive-search method: https://github.com/capnrob97/zarankiewicz-14x14/tree/2c72b28be4df579899f87761ebc2192569f3e96d"
+
+quantavane-2026-binary-covering-codes:
+  string: "A. Canli (Quantavane), Binary covering codes: 21 improved upper bounds on K(n, R), GitHub repository arhancanli/quantavane-lean-records, commit a183e13 (2026-12-12)."
+  date: "2026-12-12"
+  url: "https://github.com/arhancanli/quantavane-lean-records/tree/a183e136d172d017d8b95d249343856c652f30c0/covering-codes"
+  notes: >-
+    Not peer reviewed. Also summarized at https://quantavane.com/results/binary-covering-codes/.
+    Gives 21 explicit binary covering codes with Lean 4 kernel proofs and an independent checker;
+    nine cells fall within the n <= 22 range tracked here: K_2(15,3) <= 104, K_2(16,3) <= 180,
+    K_2(17,3) <= 316, K_2(17,4) <= 104, K_2(18,4) <= 160, K_2(20,6) <= 54, K_2(21,4) <= 768,
+    K_2(22,4) <= 1408, and K_2(22,7) <= 48. The remaining 12 cells are for n >= 24 (outside
+    the q^n <= 3^14 range). Searches were run by an AI agent.
+  added_by: pinetail-a

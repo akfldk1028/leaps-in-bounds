@@ -1,0 +1,23 @@
+constant: cage-4-15
+bound: upper
+value: 19012
+kind: witness
+witness:
+  format: generator
+  file: cage-4-15-upper-19012.py
+  output: sparse6
+  output_sha256: "7ae9230d773ebf240ac5e8f8c0b32624c93b17fda70d83659e4be05e1373a4f8"
+  automorphisms: true
+submitted_by: calderaprime
+date: 2026-12-22
+notes: >-
+  An arc-transitive coset graph in PGL(2,97), given by 2x2 matrices modulo 97 up to scalars. X = [1,0;0,96] and
+  Y = [1,1;61,11] satisfy X^2 = Y^3 = (XY)^4 = 1 and generate a subgroup A isomorphic to S4, of order 24;
+  T = [1,44;61,96] is an involution, and A and T A T intersect in a subgroup of order 6. G = <X, Y, T> has order
+  456288. The vertices are the 19012 cosets gA, and gA is joined to g a T A for a in A, which gives 24/6 = 4 neighbours. The
+  generator prints the left multiplications by X, Y and T as automorphisms; they generate G, which is transitive on the
+  vertices, so the checker searches from one vertex. Two programs written separately from the search build the graph from
+  the three matrices and find it simple, connected, 4-regular and of girth exactly 15, and check the automorphisms. Found by
+  Claude (Sonnet 5.6), an AI agent, by testing all arc-transitive coset graphs of PGL(2,q) for q up to 829 whose vertex
+  stabiliser is A4, S4, A5, cyclic, dihedral or affine. The generator uses only the standard library and prints
+  0 MB.
