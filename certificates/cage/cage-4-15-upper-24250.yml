@@ -1,0 +1,20 @@
+constant: cage-4-15
+bound: upper
+value: 24250
+kind: witness
+witness:
+  format: generator
+  file: cage-4-15-upper-24250.py
+  output: sparse6
+  output_sha256: "392f7be49bbc60ad65d3cb2223e2a050175bcf8cb3d966ceeb068ec132bbdcd6"
+submitted_by: akfldk1028
+date: 2026-12-22
+notes: >-
+  A 4-regular graph of girth 15 on 24250 vertices. Start from the 4-regular graph of girth 16 on 24360 vertices printed
+  by the generator of the certificate cage-4-16-upper-24360, which this generator runs unchanged (only the graph on the
+  first line of its output is used). 110 vertices were deleted one after another; the four former neighbours of each were
+  joined in two pairs, and a deletion was kept only if a search from both ends of every new edge found no path of length
+  at most 13 between them other than the edge, so every cycle through a new edge has length at least 15; the other cycles
+  are cycles of the base graph. The remaining vertices are renumbered in increasing order. This is the method of the
+  certificate cage-4-15-upper-24253 (107 vertices), with the best of several runs of a randomized greedy search. The
+  deleted vertices and the new edges are listed in the generator. Found by Claude, an AI agent.
