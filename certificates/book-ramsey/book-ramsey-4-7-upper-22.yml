@@ -1,0 +1,33 @@
+constant: book-ramsey-4-7
+bound: upper
+value: 22
+kind: lean
+lean:
+  url: https://github.com/iFrav/leaps-in-bounds/blob/a1d9f88a7698bef035c84a97ddf9b7058b577c3e/formal/LeapsInBounds/Proofs/BookRamsey4722/Upper.lean
+  theorem: LeapsInBounds.Proofs.BookRamsey4722.upper
+attestation:
+  by: iFrav
+  checker: https://github.com/daniel-munro/leaps-in-bounds/blob/1fb42a67317e3f71efb24619af88a7a69ca5e422/scripts/check_lean.lean
+  evidence: https://github.com/iFrav/leaps-in-bounds/blob/a1d9f88a7698bef035c84a97ddf9b7058b577c3e/formal/attest/BookRamsey4722/replay.json
+  command: cd formal && sh attest/BookRamsey4722/verify.sh
+  notes: >-
+    Run from the pinned proof checkout with Lean 4.36.0. The import closure of Upper.lean has 1,608 LeapsInBounds
+    modules, about 57 MB of Lean source including generated data, over the 500 kB limit. A clean build took about
+    104 minutes on an Apple M2 Pro laptop (10 CPU cores, 16 GB RAM, 3 Lean threads). The unchanged checker replayed
+    every imported LeapsInBounds.Proofs declaration through the kernel and checked
+    LeapsInBounds.Proofs.BookRamsey4722.upper. It accepted UpperBound 4 7 22 and rejected the same theorem at
+    UpperBound 4 7 21 and LowerBound 4 7 22 on type. The replay took 11,558 s (about 3 h 13 min, peak 8.1 GB); it ran on f5b4eef, and the rebase onto current main
+    changed no file of the import closure. The raw output is at
+    https://github.com/iFrav/leaps-in-bounds/blob/a1d9f88a7698bef035c84a97ddf9b7058b577c3e/formal/attest/BookRamsey4722/replay-result.json
+submitted_by:
+  github: iFrav
+  name: Ruslan Varfolomeev
+date: 2026-12-22
+notes: >-
+  This certifies the upper bound recorded under varfolomeev-2026-book-ramsey. With book-ramsey-4-7-lower-22 it gives
+  R(B4, B7) = 22. Solution.lean states the bound with UpperBound and HasBook unfolded into Mathlib and proves it by
+  upper. Match.lean proves the equivalence with UpperBound 4 7 22 by Iff.rfl. Earlier.upper reduces the bound by
+  degree histograms. No7.no_degree_7' excludes degree 7 in the range 7 to 10. In the range 8 to 10,
+  theoremT excludes degree 10. No9.no_regular_9 excludes 9-regular colourings. Lean checks all tables
+  and search data. No external search results are trusted. The mathematics and the proof were found by AI agents, directed by
+  Ruslan Varfolomeev: Claude Opus 5.5 and Claude Fable 5.2 in Claude Code, and ChatGPT (GPT-6.2).

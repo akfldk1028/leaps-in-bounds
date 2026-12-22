@@ -1,0 +1,24 @@
+constant: degree-diameter-19-6
+bound: lower
+value: 4626477
+kind: witness
+witness:
+  format: generator
+  file: degree-diameter-19-6-lower-4626477.py
+  output: sparse6
+  output_sha256: "1ae8709d847c843078d3164040e58a06cfc62a12352db8c802f9fbeaa8b52dde"
+  automorphisms: true
+submitted_by: calderaprime
+date: 2026-12-22
+source: rajiv-2026-09c
+notes: >-
+  Two copies of the incidence graph of the split Cayley hexagon H(16), in which every point is within distance 5 of
+  every line. Point x of copy 1 is joined to line b(x) and to point x of copy 2, for a bijection b from points to
+  lines. As in the surgery of R. Rajiv (Zenodo 10.5281/zenodo.23052995), the edges between equal points are cut at a
+  set of points, here the 69649 points on the lines of a Hermitian spread (the hexagon lines in a hyperplane that meets
+  the quadric in an elliptic quadric), and a new vertex for each is joined to that point in both copies, to a line of
+  each copy and to 14 or 15 other new vertices. Then 82904 other points of copy 1 get a twin with the same neighbours,
+  at most two on each line. Everything is invariant under a cyclic group of order 241 that acts semiregularly, and the
+  generator prints its generator after the graph. Found and checked by Claude AI agents (Claude Code): the
+  generator's output was compared with a graph whose diameter was checked by a separate program written from scratch,
+  with one breadth-first search per orbit.

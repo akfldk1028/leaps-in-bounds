@@ -273,6 +273,7 @@ covering-code-2-15-2,310,,habsieger-plagne-2000,keri-binary-covering-table
 covering-code-2-15-2,,384,ostergard-kaikkonen-1998,keri-binary-covering-table
 covering-code-2-15-3,70,,li-chen-1994,keri-binary-covering-table
 covering-code-2-15-3,,112,honkala-hamalainen-1988,keri-binary-covering-table
+covering-code-2-15-3,,104,quantavane-2026-binary-covering-codes,
 covering-code-2-15-4,22,,zhang-lo-1992,keri-binary-covering-table
 covering-code-2-15-4,,32,ostergard-kaikkonen-1998,keri-binary-covering-table
 covering-code-2-15-4,23,,gijswijt-polak-2025,
@@ -285,6 +286,7 @@ covering-code-2-16-2,512,,zhang-1991,keri-binary-covering-table
 covering-code-2-16-2,,768,trivial,keri-binary-covering-table
 covering-code-2-16-3,115,,habsieger-plagne-2000,keri-binary-covering-table
 covering-code-2-16-3,,192,,keri-binary-covering-table
+covering-code-2-16-3,,180,quantavane-2026-binary-covering-codes,
 covering-code-2-16-4,33,,zhang-lo-1992,keri-binary-covering-table
 covering-code-2-16-4,,64,trivial,keri-binary-covering-table
 covering-code-2-16-4,34,,gijswijt-polak-2025,
@@ -302,8 +304,10 @@ covering-code-2-17-2,,1536,trivial,keri-binary-covering-table
 covering-code-2-17-2,889,,gijswijt-polak-2025,
 covering-code-2-17-3,187,,habsieger-plagne-2000,keri-binary-covering-table
 covering-code-2-17-3,,320,ostergard-kaikkonen-1998,keri-binary-covering-table
+covering-code-2-17-3,,316,quantavane-2026-binary-covering-codes,
 covering-code-2-17-4,52,,li-chen-1994,keri-binary-covering-table
 covering-code-2-17-4,,112,honkala-hamalainen-1988,keri-binary-covering-table
+covering-code-2-17-4,,104,quantavane-2026-binary-covering-codes,
 covering-code-2-17-5,19,,zhang-lo-1992,keri-binary-covering-table
 covering-code-2-17-5,,32,ostergard-kaikkonen-1998,keri-binary-covering-table
 covering-code-2-17-5,20,,gijswijt-polak-2025,
@@ -320,6 +324,7 @@ covering-code-2-18-3,316,,zhang-lo-1992,keri-binary-covering-table
 covering-code-2-18-3,,512,brualdi-pless-1990,keri-binary-covering-table
 covering-code-2-18-4,83,,zhang-1991,keri-binary-covering-table
 covering-code-2-18-4,,192,cohen-honkala-litsyn-lobstein-1997,keri-binary-covering-table
+covering-code-2-18-4,,160,quantavane-2026-binary-covering-codes,
 covering-code-2-18-5,27,,zhang-lo-1992,keri-binary-covering-table
 covering-code-2-18-5,,64,trivial,keri-binary-covering-table
 covering-code-2-18-5,28,,gijswijt-polak-2025,
@@ -358,6 +363,7 @@ covering-code-2-20-5,62,,li-chen-1994,keri-binary-covering-table
 covering-code-2-20-5,,128,trivial,keri-binary-covering-table
 covering-code-2-20-6,24,,bhandari-chanduka-lal-1998,keri-binary-covering-table
 covering-code-2-20-6,,64,trivial,keri-binary-covering-table
+covering-code-2-20-6,,54,quantavane-2026-binary-covering-codes,
 covering-code-2-20-7,12,,keri-2009-b,keri-binary-covering-table
 covering-code-2-20-7,,28,cohen-honkala-litsyn-lobstein-1997,keri-binary-covering-table
 covering-code-2-20-8,9,,keri-ostergard-2007,keri-ostergard-2008
@@ -372,6 +378,7 @@ covering-code-2-21-3,1475,,honkala-1991,keri-binary-covering-table
 covering-code-2-21-3,,3072,ostergard-kaikkonen-1998,keri-binary-covering-table
 covering-code-2-21-4,336,,li-chen-1994,keri-binary-covering-table
 covering-code-2-21-4,,896,honkala-hamalainen-1988,keri-binary-covering-table
+covering-code-2-21-4,,768,quantavane-2026-binary-covering-codes,
 covering-code-2-21-5,95,,li-chen-1994,keri-binary-covering-table
 covering-code-2-21-5,,256,trivial,keri-binary-covering-table
 covering-code-2-21-6,33,,li-chen-1994,keri-binary-covering-table
@@ -393,6 +400,7 @@ covering-code-2-22-3,2544,,habsieger-plagne-2000,keri-binary-covering-table
 covering-code-2-22-3,,4096,trivial,keri-binary-covering-table
 covering-code-2-22-4,553,,li-chen-1994,keri-binary-covering-table
 covering-code-2-22-4,,1536,ostergard-kaikkonen-1998,keri-binary-covering-table
+covering-code-2-22-4,,1408,quantavane-2026-binary-covering-codes,
 covering-code-2-22-5,150,,li-chen-1994,keri-binary-covering-table
 covering-code-2-22-5,,512,trivial,keri-binary-covering-table
 covering-code-2-22-6,49,,li-chen-1994,keri-binary-covering-table
@@ -400,6 +408,7 @@ covering-code-2-22-6,,128,trivial,keri-binary-covering-table
 covering-code-2-22-7,20,,li-chen-1994,keri-binary-covering-table
 covering-code-2-22-7,,64,trivial,keri-binary-covering-table
 covering-code-2-22-7,21,,gijswijt-polak-2025,
+covering-code-2-22-7,,48,quantavane-2026-binary-covering-codes,
 covering-code-2-22-8,11,,keri-2009-b,keri-binary-covering-table
 covering-code-2-22-8,,28,cohen-honkala-litsyn-lobstein-1997,keri-binary-covering-table
 covering-code-2-22-9,9,,keri-ostergard-2007,keri-ostergard-2008

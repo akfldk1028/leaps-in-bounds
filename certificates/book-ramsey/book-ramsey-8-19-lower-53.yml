@@ -1,0 +1,13 @@
+constant: book-ramsey-8-19
+bound: lower
+value: 53
+kind: witness
+witness:
+  format: graph6
+  data: 's?AAD@OiEg\O\OmgJiD\OTt?ji?ji?Tt?q[sERegXMYoq[tOq[tgXMYyERajOq[TLBHpUYERAmYERAnLBG`TrOqGTMYEPAkxgWCIhrOsGTHrOsGTcxgYCIxMYA`AjHrPSGTZ@k@kEouBWBWL_uBWBWLoZ@l@kEgEoZoZ@i_uBUBWNUBWLWL_|KEo]oZ?ykEoUoZAyuBWBWL`\^~~w???????@~~~_@'
+submitted_by: akfldk1028
+date: 2026-12-22
+notes: >-
+  A graph on 52 vertices in which the ends of every edge have at most 7 common neighbours
+  and the ends of every non-edge at most 18 common non-neighbours. Found by tabu search over
+  edge orbits of a cyclic permutation group (ansatz c20x2+h1+2), minimising excess codegrees. Found by Claude, an AI agent.
