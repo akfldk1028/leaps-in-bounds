@@ -1,0 +1,20 @@
+constant: cage-11-11
+bound: upper
+value: 313848
+kind: witness
+witness:
+  format: generator
+  file: cage-11-11-upper-313848.py
+  output: sparse6
+  output_sha256: "beb81b3bd4f1af6523e4fa603e365f9067106584c134e17bbd0109ccbae705ef"
+submitted_by: akfldk1028
+date: 2026-12-22
+notes: >-
+  An 11-regular graph of girth 11 on 313848 vertices. Start from the 11-regular bipartite graph H_1(11) of girth 12 on
+  313874 vertices, as printed by the generator of the certificate cage-11-12-upper-313874, which this generator runs
+  unchanged. 13 times, the two ends of an edge were deleted and the 20 neighbours left with one edge missing were joined
+  in pairs, any two of them, on the same side or not (the double-matching splice of hashimoto-2026-cages, Theorem 4.1(b),
+  repeated instead of applied once, with any pairing allowed). An excision was kept only if a search from both ends of
+  every new edge found no path of length at most 9 between them other than the edge, so every cycle through a new edge has
+  length at least 11; the other cycles are cycles of H_1(11). The remaining vertices are renumbered in increasing order.
+  The deleted vertices and the new edges are listed in the generator. Found by a randomized greedy search by Claude, an AI agent.
