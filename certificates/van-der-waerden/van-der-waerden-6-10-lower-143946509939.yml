@@ -1,0 +1,18 @@
+constant: van-der-waerden-6-10
+bound: lower
+value: 143946509939
+kind: witness
+witness:
+  format: generator
+  file: van-der-waerden-6-10-lower-143946509939.py
+  output: coloring
+  output_sha256: 990b403ffcaa071e5305a60af513910e6cbded8e448c5afcd047414dc3905d9c
+  modulus: 1391137
+submitted_by: akfldk1028
+date: 2026-12-22
+notes: >-
+  A block of size 121 in which each residue leaves out two of six colors, so that for every color the
+  residues leaving it out meet every 10-term progression of Z_121 (found by local search), applied to the
+  4-coloring of 11497 x 103474 integers (Xu's product on van-der-waerden-2-10-lower-103475):
+  121 x 11497 x 103474 = 143946509938 integers. The modulus 1391137 = 121 x 11497 makes each column
+  the 2-coloring of 103474 integers with its colors renamed. Built with an AI agent (Claude).
