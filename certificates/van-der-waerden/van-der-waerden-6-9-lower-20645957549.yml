@@ -1,0 +1,15 @@
+constant: van-der-waerden-6-9
+bound: lower
+value: 20645957549
+kind: witness
+witness:
+  format: generator
+  file: van-der-waerden-6-9-lower-20645957549.py
+  output: coloring
+  output_sha256: 7613180b89b5c2609e7f09f78cf66b0a0dace7799ab992324786082926b70c86
+  modulus: 500326
+submitted_by: akfldk1028
+date: 2026-12-22
+source: kim-2026
+notes: >-
+  Xu's product with the 2-color block of 5158 = 2 x 2579 (as in van-der-waerden-5-9-lower-1489914093) on the 3-coloring of 4002706 integers of van-der-waerden-3-9-lower-4002707, which is one integer longer than the 3-coloring behind kim-2026's W(6,9) > 5158 x 4002705: 5158 x 4002706 = 20645957548 integers, 5158 more. The modulus 500326 = 97 x 5158 makes each column the 2-coloring of van-der-waerden-2-9-lower-41266 with its colors renamed. Follows from the two constructions and that certificate; built with an AI agent (Claude).
