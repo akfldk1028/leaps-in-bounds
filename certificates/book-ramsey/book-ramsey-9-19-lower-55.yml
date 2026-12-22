@@ -1,0 +1,13 @@
+constant: book-ramsey-9-19
+bound: lower
+value: 55
+kind: witness
+witness:
+  format: graph6
+  data: 'uwdY@cJIK?iJHOCChPYHO?`eH@Y@IHK_EOIJI@ICHCCaPIJ@QHOKGCKoQH@\TNjIssHnt}HNP|ihyXMsKMnENlHyJTnhIWKuHftG}LLPyJXTTNhPnue`KKyL}HL?YXlTNHPt}sKK`DyP|h@@XRTnhPGNtepKK`EN]LL?IJNjIiiOIKHnueGcKhNPnqPGBhyXlOQHPKMnucGcGlHyP|Q@@^hIYlOQH@Hfteo`K`DLPzppO@PW'
+submitted_by:
+  github: BruceW-07
+  name: Zi Wang
+  affiliation: ZJUVAI
+date: 2026-12-22
+notes: '23-regular graph on 54 vertices (621 edges) invariant under left multiplication by the non-abelian Heisenberg group UT(3, F_3) of order 27 acting on two orbits V_0, V_1 of size 27. Every edge has at most 8 common neighbors (no B_9) and every non-edge has at most 18 common non-neighbors (no B_19 in the complement), establishing R(B_9, B_19) >= 55. Found via breakout-weighted 1-flip + 2-swap tabu search over the 53 orbit variables by an AI agent (Antigravity) directed by Zi Wang; reproducible solver archived in ZJUVAI/math-witness PR #201.'

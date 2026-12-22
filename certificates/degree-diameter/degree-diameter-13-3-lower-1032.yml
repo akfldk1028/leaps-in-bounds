@@ -1,0 +1,23 @@
+constant: degree-diameter-13-3
+bound: lower
+value: 1032
+kind: witness
+witness:
+  format: sparse6
+  file: degree-diameter-13-3-lower-1032.s6
+submitted_by:
+  github: TheodorNEngoy
+  name: Theodor Engøy
+  affiliation: Turnfeed
+date: 2026-12-22
+notes: >-
+  Theodor Engøy directed the work. OpenAI Codex designed, searched for and checked the graph.
+  Five parents per block, three affine planes over GF(5) and 125 line vertices.
+  Codex searched over translations between planes and cyclic shifts of the line labels.
+  Duplicating the five lines of one direction on one plane gave the last five vertices.
+  The graph has 6,692 edges, 32 vertices of degree 12 and 1,000 of degree 13.
+  For the outer 512 vertices Codex used Delorme's graph (https://doi.org/10.1016/S0195-6698(85)80043-3)
+  in V. Pelekhaty's numbering (https://web.mat.upc.edu/francesc.comellas/delta-d/desc_g/adjacencies/adjD3/n585d9k3_adjlist.txt).
+  The layer approach was inspired by Haitong Ma and the MathRSI team
+  (https://web.mat.upc.edu/francesc.comellas/delta-d/desc_g/desc_g3.html#123)
+  and by Dharunish Yugeswardeenoo's earlier examples (https://doi.org/10.5281/zenodo.25015392).

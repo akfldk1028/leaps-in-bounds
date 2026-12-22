@@ -88,6 +88,27 @@ Yugeswardeenoo's (9,6) 77418, (10,6) 137234, (12,6) 364272 and (14,6) 825086 (ze
 - **The isomorphism from the generated H(q) to H'.** Colour refinement with vertices fixed one at a time doesn't work here: fixing a vertex only splits the others by distance, and the search branched without end. What works uses the fact that two vertices at distance at most 5 are joined by a unique shortest path, so a map known on both ends is known on the path. Map a 12-cycle through a line to one in H' and close under shortest paths; the cycle alone is closed. Add a neighbour of a vertex of the cycle (any image) and a neighbour of the vertex five steps along (each candidate image tried). For q = 8 and 9 the closure is the subhexagon over GF(2) or GF(3), 126 and 728 vertices, and one more vertex outside it, again with each candidate tried, gives everything; for q = 11 and 13 it gives everything at once. 2 to 5 tries, under a minute to 13 minutes.
 - **Checker time.** The diameter check of the four generators' outputs took 1, 3.5, 20 and 77 minutes, so (14,6) is over the hour allowed.
 
+## Replacing the inner layers of diameter-three graphs
+
+In some diameter-three graphs the outer vertices stay within distance three of each other when the core is removed. This permits a search on a much smaller graph.
+
+### Keeping the boundary
+
+For the 176-vertex graph of `yugeswardeenoo-2026-11-08`, half the diagonal of the fifth power of the adjacency matrix separates 128 outer vertices (17 or 22), 32 boundary vertices (16) and 16 inner vertices (32). Keep the 512 edges incident to the outer vertices. Each boundary vertex then has four outer neighbours and three free edges. Replace the 16 inner vertices by 24 and use simulated annealing on the 56 non-outer vertices, switching the endpoints of two edges at a time. Count pairs still farther apart than three. The resulting graph is in `degree-diameter-7-3-lower-184`.
+
+For a fast score, precompute the distances up to three in the fixed part. From a non-outer vertex to an outer vertex, try zero, one or two initial variable edges followed by fixed edges. Each outer vertex has only one non-outer neighbour, so these orders suffice. Between two non-outer vertices a shortest path of length at most three is wholly fixed or wholly variable. The sets of variable neighbours fit in 64-bit words.
+
+### Using affine planes inside Delorme's graph
+
+Start with vertices 73 through 584 of [Pelekhaty's numbering](https://web.mat.upc.edu/francesc.comellas/delta-d/desc_g/adjacencies/adjD3/n585d9k3_adjlist.txt) of the 585-vertex graph in `delorme85agraphs`. In the two witnesses below the new numbers are 0 through 511. Each of eight branches has eight blocks of eight consecutive vertices. Every two different blocks have one edge between them. Attach q parents to all eight vertices in each block, for degree limit 8+q. Parents in different blocks are now within three steps.
+
+Give each branch a parallel class on each of several affine planes of order q. A line vertex meets its q points and one parent in each of the branch's eight blocks. This fills its degree exactly. A point reaches every outer vertex in at most three steps via a line and a parent. Assignments of parents to lines can therefore be searched branch by branch or in pairs. A line can be duplicated if the points and parents have room.
+
+- For q=4, use two planes over GF(4). Pair six branches into three directions and double each line in the remaining two directions. Join each point to its twin in the other plane and translate within its plane by a fixed nonzero vector parallel to the last direction. For each pair of branches, enumerate the links among eight parents of corresponding blocks, allowing one extra edge at each outer vertex of degree seven. Vary the permutation of the four labels between planes. Six small patterns suffice. See `degree-diameter-12-3-lower-880`, with parents 512–767, points 768–799 and lines 800–879.
+- For q=5, use three planes with directions x, x, y, y, x+y, x+2y, x+3y and x+4y modulo five. Translate points from plane 0 to 1 by (1,3) and (2,1), from 1 to 2 by (1,3), (2,1) and (4,2), and from 2 to 0 by (1,1) and (2,3). All edges are undirected. Giving only planes 1 and 2 the extra translation leaves one free edge at every point of plane 0. Duplicate its x+y lines. Match corresponding parents in adjacent pairs of blocks of that branch and choose the four line labels by cyclic shifts. See `degree-diameter-13-3-lower-1032`, with parents 512–831, points 832–906, lines 907–1026 and additional lines 1027–1031.
+
+In both examples the only vertices with spare degree lie in the outer layer. Even the union of their radius-two balls misses some points. Adding one vertex with no changes to the old edges cannot work.
+
 ## False twins and the `hamming-lines` format
 
 Adding a false twin of a vertex (a new vertex joined to the same neighbors) keeps the diameter if it's at least 2, and raises by one the degree of each neighbor. So a graph of degree d and diameter k, with a set of S vertices whose neighborhoods are disjoint, gives N(d+1,k) >= n + S. Badaoui and Vaughan used this on Yugeswardeenoo's (16,5) graph on 159744 vertices, with S = 7936, for (17,5). The same trick may lift other records by one degree; it only needs a large set of vertices pairwise at distance at least 3 in the record graph.
@@ -127,6 +148,18 @@ Searches that found nothing, for diameter 4 and 5:
 - **Line lifts over F_q^4 and F_q^5.** The (12,4), (13,4), (14,4), (15,4), (16,4) and (20,4) records are line lifts over F_3^4 or F_5^4 with a single chart for all controller vertices ((12,4) and (20,4) were rebuilt edge for edge from a chart and controller permutations), and the (15,5), (16,5), (18,5) and (20,5) records are line lifts over F_q^5. Searches for larger controllers with the records' own charts found none: exhaustive in the families containing the records for (12,4) and (20,4); for the (18,5) chart over F_3^5, Cayley controllers of order 841 to 1008, metacyclic and others such as PSL(2,7) × Z_6, left at least 2 pairs of controller vertices uncovered. A new chart over F_4^4 worked at 64 controller vertices but stalled a few pair orbits short at 68 to 72.
 - **Deleting from larger records.** Every edge of the (20,4) record is the only path of length at most 4 for some pair, so no matching can be removed to lower the degree.
 
+## Cutting and filling the hexagon compounds (diameter 6)
+
+The compounds of Gómez and Fiol join m copies of the incidence graph of the split Cayley hexagon H(q) by perfect matchings, for degree q + m and diameter 6. As for W(13) above, every point of H(q) is within distance 5 of every line, so some of the matchings that preserve type can be cut at sets of points and lines, and new vertices joined to one freed point and one freed line of every copy (Rajiv, `rajiv-2026-09c`). What allows much larger cut sets here:
+- **Cut points on a Hermitian spread.** Cut the points on the q^3 + 1 hexagon lines in a hyperplane that meets the quadric in an elliptic quadric. These lines are pairwise at distance 6, so two cut points are collinear only on one of them, and every detour around a cut edge still has length at most 6. No search is needed, and counting tangent lines shows that no larger set works by this argument.
+- **Cut lines that meet.** The cut lines can be any set if each new vertex holds the same line in every copy and the new vertices of two cut lines that meet are adjacent. It is then enough that each cut line meets no more others than a new vertex has degree to spare, and simulated annealing finds such sets quickly. Without that rule, a set in which each line meets at most one other works.
+- **Symmetry first.** The spread is invariant under a cyclic subgroup of SU(3,q), of order 37, 157 and 241 for q = 11, 13 and 16, which acts semiregularly on points and lines. Choosing the cut lines, the attachments and the edges between new vertices as unions of its orbits leaves one breadth-first search per orbit, which the `automorphisms` field of a witness can use. The few far pairs left between new vertices went by exchanging orbits of attachments.
+- **Two copies.** The Gómez-Fiol construction needs m(m − 1)/2 to be even. Two copies still work at degree q + 3: the points of copy 1 are matched both to the lines and to the points of copy 2, which covers all pairs between the copies. This leaves room for false twins of points of copy 1, at most two on each line, besides the new vertices on the cut points.
+
+The arguments were checked by breadth-first search from every vertex for small q (5, 7 and 8) before building the large graphs.
+
+What didn't help: with five copies at q = 13, a version with more orbits of cut points and lines stalled with about 124 far pairs left (its new vertices have only 8 neighbours among themselves, so many pairs of them depend on paths through the hexagons). Other symmetry groups for choosing the twins (orders 17, 91 and 273, a 17 × 17 torus, or none) gave no real gain.
+
 ## Upper bounds below the Moore bound: Damerell's argument in Lean
 
 `LeapsInBounds.Proofs.DegreeDiameterDamerell` proves N(d,k) <= M(d,k) - 2 for odd d and k >= 3, one pair (d,k) at a time, by Damerell's argument (`damerell-1973`) as presented in Steller's MSc thesis (University of Delaware, 2020), chapter 5.
@@ -160,6 +193,24 @@ Searches that found nothing, for diameter 4 and 5:
 - **Repeats are cycles.** With walks of length at most k - 1 unique, two different walks with a common end leave the start and reach the end in different directions and close a cycle of length 2k - 1 or 2k (`cycle_of_repeat`); `rebalance` turns two walks that meet, of total length at most 2k, into such a pair.
 - **What worked.** Writing each step of the paper as "this vertex is saturated by these named walks" and building the new walks by prepending, appending and reversing, with their positions recorded, rather than through cycle maps on `ZMod n`. Some published steps are only sketched; the proofs here follow the published outline but several cases were reworked.
 - **Defect 4.** A proof along the same lines that excludes defect 4 for k >= 5 (`miller-pineda-2009`) also exists, built on these modules, but with its imports it is about 0.7 MB of Lean, over the 500 kB evidence limit, so it isn't here.
+
+## Excluding small defects for d >= 4, k >= 4: counting eigenvalues in Lean
+
+The `DegreeDiameterWindow_<d>_<k>` modules prove upper bounds below the Moore bound M = M(d,k) by excluding each order M - e on its own. The general part is in the `RegularWindow*` modules; each pair only adds data that Lean's kernel evaluates (`decide +kernel`). The method, including the integer eigenvalue counts and the linear-programming certificates, is Sitjar's for k = 3 (Zenodo 10.5281/zenodo.25207252, sections 8 and 9), whose paper has bounds at k = 3 at least as strong as this gives. What follows is the version for k >= 4.
+
+- **Windows.** A graph of order M - e, for e small, is d-regular, and G(A) = J + B, where G is the sum of the non-backtracking walk polynomials F_0, ..., F_k, J is the all-ones matrix and B >= 0 counts the extra walks, with row sums e. So every eigenvalue x other than d has |G(x)| <= e, which leaves k short disjoint intervals, one around each root of G. The number of eigenvalues in each is an integer.
+- **Traces.** For e <= d a cycle shorter than 2k - 1 would cost more than e extra walks, so tr F_i(A) and tr(F_i(A) B) are known or bounded for i < k, and the walk matrices F_i(A), i < k, have disjoint supports. That also bounds tr(F_i(A) X) for the nonnegative matrices X = B² - e and X = B³ - (2e - 1)B. For e from d + 1 to 2d - 1 there can be cycles of length 2k - 2, but at most one through each vertex, and every bound is affine in the number r of vertices on them, so only r = 0 and r = n matter.
+- **Certificates.** An integer combination of F_i G^j, j <= 3, that is at least w_s on window s bounds the weighted count Σ w_s n_s. Two of them, with weights w and -w, exclude the order if no integer lies between the bounds. Where no pair does, several inequalities leave a small box of integer points, and each point violates one of them (`RegularWindowCuts`). Rows F_i with i >= k may be used with coefficients <= 0, since their traces are nonnegative.
+- **Finding them.** A linear program for each weight vector. In the monomial or walk basis, double precision loses about 2e-7 n, too much for large n. Writing the combination in the Hermite basis at the roots of G, computed with 110 digits, makes the program well scaled, at 0.02 to 0.1 s each. Then round to the smallest denominator that passes an exact check. The dual solutions show which weight vectors to try next.
+- **Lean.** Positivity on a window is checked by Horner's scheme and bisection on integer polynomials (`RegularWindowPoly`). One module per pair, split into parts for the larger ones: one per degree needed over 5 GB of memory.
+- **Controls.** The same search doesn't exclude the known graphs of small defect, (4,2), (5,2) and (3,3).
+
+Where it stops:
+- **k = 4 and part of k = 5.** There are integer counts that satisfy every inequality above, so no certificate of these kinds exists for the next e. A sharper bound on the traces with B² is needed.
+- **k = 6.** The intervals for Σ w_s n_s are typically 1 to 3.5 wide, just too wide.
+- **e >= 2d.** From there cycles of length 2k - 3 can occur. The trace bounds have an analogue for e = 2d and 2d + 1, not tried in Lean; for many pairs with k >= 7 the bound stops at 2d for this reason only.
+
+Defect 2 for d odd and k even is also excluded by Lemma 2.15 of `garbe-2014` whenever F_0 + ... + F_k takes neither value 2 nor -2 at an integer: a one-line check that succeeds for every odd d from 5 to 2001 and even k from 4 to 40 except (5,4), and its Theorem 1.3 covers k = 4.
 
 ## Finding sources
 

@@ -1,0 +1,15 @@
+constant: van-der-waerden-5-8
+bound: lower
+value: 132123542
+kind: witness
+witness:
+  format: generator
+  file: van-der-waerden-5-8-lower-132123542.py
+  output: coloring
+  output_sha256: c813b55d2cedbf4bcd0fed9faf16dc37070523b086b4dcb0b00ae3d32f6f3e6b
+  modulus: 11494
+submitted_by: akfldk1028
+date: 2026-12-22
+source: blankenship-c-t-2018
+notes: >-
+  Blankenship, Cummings and Taranchuk's product with p = 7 on Xu's product of the zipped block of 1642 = 2 x 821 and the 2-coloring of 11495 integers of van-der-waerden-2-8-lower-11496, as in van-der-waerden-5-8-lower-132123533, with another choice of the color each class mod 7 leaves out and of the order of each palette, and 11 spare integers at the two ends instead of 2: 132123541 integers. A spare integer of residue w mod 11494 takes a color its column doesn't have when no 8-term progression mod 11494 through w lies in the residues where that color occurs, which is the test by modulus; the palettes were chosen by a random search for the most spare integers found greedily. Built with an AI agent (Claude).

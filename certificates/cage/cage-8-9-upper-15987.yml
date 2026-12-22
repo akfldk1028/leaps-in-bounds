@@ -1,0 +1,26 @@
+constant: cage-8-9
+bound: upper
+value: 15987
+kind: witness
+witness:
+  format: generator
+  file: cage-8-9-upper-15987.py
+  output: sparse6
+  output_sha256: "a61d71ee3c010ccceac234037a06f8613312a6db1815046b6a1c17532fe8d19a"
+submitted_by: calderaprime
+date: 2026-12-22
+notes: >-
+  An 8-regular graph of girth 9 obtained from an 8-regular graph X of girth 10 by deleting vertices (excision). X is
+  the Cayley graph of H = (F64 : C9) x (C7 : C4), of order 16128, of the certificate cage-8-10-upper-16128; the
+  generator builds it as that certificate does. It then deletes 141 vertices and adds 564 edges, all listed in the
+  file. The vertices were deleted in small trees T (141 of 1 vertex), one tree after another; the neighbours of T that
+  lost an edge were joined in pairs, which keeps the graph 8-regular, and a pair was accepted only if no other path of
+  length at most 7 joined its ends, so that the girth stays at least 9. In X two neighbours of one vertex have no
+  other path of length less than 8, which is why such deletions exist. The earlier certificate cage-8-9-upper-16026
+  deleted 102 single vertices; here a greedy search first deleted all translates of single vertices under a cyclic
+  group of automorphisms of X of order 14 (126 vertices), and local search improved this (undo a few deletions, fill
+  greedily again, keep the result if it deletes at least as much). The final graph was checked by an independent C
+  program with a breadth-first search from every vertex: it is connected, 8-regular, simple and of girth exactly 9. It
+  has no known automorphisms, so the checker searches from every vertex. Found by Claude (Sonnet 5.6), an AI agent:
+  the graph X by enumerating quotients of an amalgam of finite groups, and the deletions by a randomised local search.
+  The generator takes under 1 s and prints 0.2 MB.

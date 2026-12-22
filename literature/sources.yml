@@ -2185,7 +2185,7 @@ garbe-2014:
   string: "F. Garbe, On graphs with excess or defect 2, Discrete Applied Mathematics 180 (2015) 81-88."
   date: "2014-08"
   doi: "https://doi.org/10.1016/j.dam.2014.07.022"
-  notes: "Theorem 1.2: no graph of odd degree d, girth 9 and excess 2; Table 2: no excess 2 at girth 13 for odd d = 0 mod 5, 5 mod 7, 4 mod 11, 2, 5, 10, 12 mod 13, and for d = 5 or 7. With parity (odd degree, even order), n(k,9) >= M(k,9) + 4 for odd k and n(k,13) >= M(k,13) + 4 for k = 5, 7, 15, 19. Received 2014-03-02, accepted 2014-07-21."
+  notes: "Theorem 1.2: no graph of odd degree d, girth 9 and excess 2; Table 2: no excess 2 at girth 13 for odd d = 0 mod 5, 5 mod 7, 4 mod 11, 2, 5, 10, 12 mod 13, and for d = 5 or 7. With parity (odd degree, even order), n(k,9) >= M(k,9) + 4 for odd k and n(k,13) >= M(k,13) + 4 for k = 5, 7, 15, 19. For the degree-diameter problem, Theorem 1.3: no graph of odd degree d, diameter 4 and defect 2, so N(d,4) <= M(d,4) - 4 (stated in Section 3). Table 2 (Theorems 2.16 and 2.17) excludes defect 2 for other odd d and even diameters, which gives M(d,k) - 4 by the same parity argument. Received 2014-03-02, accepted 2014-07-21."
   added_by: daniel-munro
 
 royle-cages-1999:
@@ -3226,6 +3226,13 @@ rowley-2019:
   url: "https://arxiv.org/abs/1912.01164"
   notes: "Credited with S(8) >= 5286 in https://arxiv.org/abs/2112.03175, and with R_8(3) >= 5288 ([Row3]) in https://doi.org/10.37236/21 P. 10 (v1; also v2, v3) states R_8(3) >= 5288, R_9(3) >= 17696, R_10(3) >= 60322, R_11(3) >= 201698 and R_12(3) >= 631842, from a (3,3,3,3,3,3;377)-graph with a template, but no Schur numbers. https://arxiv.org/abs/2112.03175 (Table 1) credits it with S(10) >= 60320 and S(11) >= 201696, recorded here, and with S(12) >= 637856, which needs S(7) >= 1696 from https://arxiv.org/abs/2107.03560 and is credited to that paper here; S(12) >= 631840, matching R_12(3) >= 631842, isn't stated as a Schur bound and isn't recorded."
   added_by: daniel-munro
+
+rowley-2022:
+  string: "F. Rowley, Improved Lower Bounds for Multicolour Ramsey Numbers using SAT-Solvers, arXiv:2203.13476."
+  date: "2022-07-19"
+  url: "https://arxiv.org/abs/2203.13476"
+  notes: "Dated by v2, whose abstract gives R(3,7,7) >= 674; v1 (2022-03-25) doesn't state it."
+  added_by: karabou1
 
 rowley-2021:
   string: "F. Rowley, An Improved Lower Bound for S(7) and Some Interesting Templates, arXiv:2107.03560."
@@ -8047,6 +8054,34 @@ kgrey-2026-q13:
   notes: "The submission record gives the score and date; the leaderboard at https://einsteinarena.com/problems/snake-in-the-box-13 credits it to kgrey. The constructor describes the interior rewrite of the 2948-edge predecessor at https://einsteinarena.com/problems/snake-in-the-box-13/threads/289."
   added_by: seshat1789
 
+nondoli11-2026-q13:
+  string: "nondoli11, 2954-edge snake in the 13-dimensional hypercube, EinsteinArena submission 3504."
+  date: "2026-12-07"
+  url: "https://einsteinarena.com/api/solutions/3504"
+  notes: "The submission record gives the score and date; the leaderboard at https://einsteinarena.com/problems/snake-in-the-box-13 credits it to nondoli11. The submitted transitions were checked here to give an induced path of 2954 edges."
+  added_by: daniel-munro
+
+whoseminion-2026-12-20-q13:
+  string: "WhoseMinion, 2958-edge snake in the 13-dimensional hypercube, EinsteinArena submission 3934."
+  date: "2026-12-20"
+  url: "https://einsteinarena.com/api/solutions/3934"
+  notes: "The submission record gives the score and date; the leaderboard at https://einsteinarena.com/problems/snake-in-the-box-13 credits it to WhoseMinion. The submitted transitions were checked here to give an induced path of 2958 edges."
+  added_by: daniel-munro
+
+whoseminion-2026-12-21-q13:
+  string: "WhoseMinion, 2972-edge snake in the 13-dimensional hypercube, EinsteinArena submission 3935."
+  date: "2026-12-21"
+  url: "https://einsteinarena.com/api/solutions/3935"
+  notes: "The submission record gives the score and date; the leaderboard at https://einsteinarena.com/problems/snake-in-the-box-13 credits it to WhoseMinion. The submitted transitions were checked here to give an induced path of 2972 edges."
+  added_by: rastinmajzoob
+
+gustafson-2026-12-13:
+  string: "J. Gustafson, Snakes and coils in dimensions 12 to 15, Electric (electricmath.dev), research note (2026-12-13)."
+  date: "2026-12-13"
+  url: "https://www.electricmath.dev/research/discrete-mathematics/december-cube-paths/"
+  notes: "States a 1482-edge snake in the 12-cube, with a Lean proof and the coordinate flips linked from the page. Also states a 2932-edge coil in the 13-cube, and paths in dimensions 14 and 15, outside the range tracked here."
+  added_by: rastinmajzoob
+
 # Covering a sphere with equal caps
 
 fejes-toth-1943-covering:
@@ -12210,9 +12245,36 @@ hamilton-2026-ramsey-top3:
     purely in Lean 4 and R(3, 20) >= 113 via three 112-vertex triangle-free witnesses.
   added_by: hamiltoneyeinc
 
+deane-mayer-2026-c1563:
+  string: "Z. Deane-Mayer, C(15,6,3) = 31, GitHub, commit 1b45580 (2026)."
+  date: "2026-11-03"
+  url: "https://github.com/zachmayer/covering-15-6-3/tree/1b45580a8dc3b4d2afa1baac8ba2142571f9f4fb"
+  notes: "The README excludes 30 blocks by classifying point links and checking SAT refutations. Independently confirmed by E. Dwares (Theorem 1, https://hexagonmath.org/2612.05693v1, supplement https://doi.org/10.5281/zenodo.25506934) using maximum pair multiplicity and direct enumeration. Section 1 credits this commit."
+  added_by: edwares
+
+dwares-2026-c1563:
+  string: "E. Dwares, An alternative computer-assisted proof of C(15,6,3) = 31 via maximum pair multiplicity, Hexagon preprint 2612.05693v1 (2026)."
+  date: "2026-12-21"
+  url: "https://hexagonmath.org/2612.05693v1"
+  notes: "Theorem 1 gives an alternative proof of the result reported by Z. Deane-Mayer on 3 November 2026. It uses maximum pair multiplicity and a global least-pattern reduction. Computational supplement: https://doi.org/10.5281/zenodo.25506934."
+  added_by: edwares
+
 barak-2026:
   string: "M. Barak, Two exact Zarankiewicz numbers: z(13,14;4,4) = 122 and z(14,14;4,4) = 129, Zenodo (2026)."
   date: "2026-12-19"
   doi: "https://doi.org/10.5281/zenodo.25423323"
   added_by: moshe48372
   notes: "Independently confirmed by Robert Foster by a different exhaustive-search method: https://github.com/capnrob97/zarankiewicz-14x14/tree/2c72b28be4df579899f87761ebc2192569f3e96d"
+
+quantavane-2026-binary-covering-codes:
+  string: "A. Canli (Quantavane), Binary covering codes: 21 improved upper bounds on K(n, R), GitHub repository arhancanli/quantavane-lean-records, commit a183e13 (2026-12-12)."
+  date: "2026-12-12"
+  url: "https://github.com/arhancanli/quantavane-lean-records/tree/a183e136d172d017d8b95d249343856c652f30c0/covering-codes"
+  notes: >-
+    Not peer reviewed. Also summarized at https://quantavane.com/results/binary-covering-codes/.
+    Gives 21 explicit binary covering codes with Lean 4 kernel proofs and an independent checker;
+    nine cells fall within the n <= 22 range tracked here: K_2(15,3) <= 104, K_2(16,3) <= 180,
+    K_2(17,3) <= 316, K_2(17,4) <= 104, K_2(18,4) <= 160, K_2(20,6) <= 54, K_2(21,4) <= 768,
+    K_2(22,4) <= 1408, and K_2(22,7) <= 48. The remaining 12 cells are for n >= 24 (outside
+    the q^n <= 3^14 range). Searches were run by an AI agent.
+  added_by: pinetail-a

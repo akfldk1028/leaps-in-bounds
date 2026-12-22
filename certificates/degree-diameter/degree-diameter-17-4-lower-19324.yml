@@ -1,0 +1,19 @@
+constant: degree-diameter-17-4
+bound: lower
+value: 19324
+kind: witness
+witness:
+  format: generator
+  file: degree-diameter-17-4-lower-19324.py
+  output: sparse6
+  output_sha256: cd7133c124fd8977baa638728acd600d25642845fb9873b4dda81415bc22ee1c
+submitted_by: akfldk1028
+date: 2026-12-22
+source: yugeswardeenoo-2026-12-20
+notes: >-
+  Graph of order 19324, maximum degree 17 and diameter 4: D. Yugeswardeenoo's graph of
+  maximum degree 16 and diameter 4 on 18432 vertices (doi:10.5281/zenodo.25454559), rewritten as
+  72 copies of the Hamming graph H(4,4) whose lines are joined in pairs as K_(4,4) or
+  to themselves as K_4, plus 892 false twins (a new vertex joined to the neighbours of
+  its source). The twin sources were chosen by local search so that no vertex exceeds degree 17.
+  Found by Claude, an AI agent.

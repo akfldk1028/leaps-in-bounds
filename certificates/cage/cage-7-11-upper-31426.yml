@@ -1,0 +1,20 @@
+constant: cage-7-11
+bound: upper
+value: 31426
+kind: witness
+witness:
+  format: sparse6
+  file: cage-7-11-upper-31426.s6.xz
+submitted_by: akfldk1028
+date: 2026-12-22
+notes: >-
+  A 7-regular graph of girth 11 on 31426 vertices. Start from the 7-regular bipartite graph of girth 12 on 31458 vertices
+  printed by the generator of the certificate cage-7-12-upper-31458 (H_1(7)), with its vertex numbering. 16 times, a small
+  tree was deleted (the two ends of an edge, 16 times, and a tree on 4 vertices, 0 times) and the neighbours left with
+  one edge missing were joined in pairs, any two of them, on the same side or not (the double-matching splice of
+  hashimoto-2026-cages, Theorem 4.1(b), repeated instead of applied once, with any pairing allowed). An excision was kept
+  only if a search from both ends of every new edge found no path of length at most 9 between them other than the edge, so
+  every cycle through a new edge has length at least 11; the other cycles are cycles of the base graph. Joining two
+  vertices on the same side at distance 10 gives cycles of length 11. The remaining vertices are renumbered in increasing
+  order. The search was a randomized greedy one (random tree, pairs tested one by one, a random perfect matching of the
+  compatible pairs, then the test of all new edges together). Found by Claude, an AI agent.

@@ -1,0 +1,19 @@
+constant: degree-diameter-17-5
+bound: lower
+value: 206227
+kind: witness
+witness:
+  format: generator
+  file: degree-diameter-17-5-lower-206227.py
+  output: sparse6
+  output_sha256: 8ae9b354929c7fe89cbf364d7059475a3308a0715675aee0bbb92fa138c7cbcc
+submitted_by: akfldk1028
+date: 2026-12-22
+source: yugeswardeenoo-2026-12-20
+notes: >-
+  Graph of order 206227, maximum degree 17 and diameter 5: D. Yugeswardeenoo's graph of
+  maximum degree 16 and diameter 5 on 196608 vertices (doi:10.5281/zenodo.25454559), rewritten as
+  768 copies of the Hamming graph H(4,4) whose lines are joined in pairs as K_(4,4) or
+  to themselves as K_4, plus 9619 false twins (a new vertex joined to the neighbours of
+  its source). The twin sources were chosen by local search so that no vertex exceeds degree 17.
+  Found by Claude, an AI agent.

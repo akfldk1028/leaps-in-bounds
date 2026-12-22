@@ -1,0 +1,17 @@
+constant: book-ramsey-9-20
+bound: lower
+value: 57
+kind: witness
+witness:
+  format: graph6
+  data: 'wXvM`VTaeiMi]ANCYi@kcIm]GnrJ_YPxbPUGIi\zIdWq{xHD}PIuGCEozwJKdYfOIj[GHtWC@[MFEc{F]fQHgWUfyNE?zQo{KUsZPO}\x_HWyW\JOX}ClLIJI|hOPt?YPNJHfgdqO~?Bnf{WXMZ?a`xjBbhJcoqVBN`C`Jq@m_mSkxEvMIoQ?kCFcszcTuFCd_otrsNOE?neNOJuQzBQC`\KOdghJVB_jh^OWoyP_\ge{IY]O?z[]EUR`|g?oFFHx['
+submitted_by:
+  github: MinfengZhu
+  name: Minfeng Zhu
+  affiliation: ZJUVAI
+date: 2026-12-22
+notes: >-
+  AI-assisted search over unions of edge orbits of PGL(2,7) acting on
+  56 cosets of subgroups of order six. The maximum numbers of common
+  neighbors in the respective colors are 8 for red and 19 for blue.
+  Math Witness EG26-20, https://github.com/ZJUVAI/math-witness/pull/248

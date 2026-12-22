@@ -1,0 +1,29 @@
+constant: cage-5-15
+bound: upper
+value: 326480
+kind: witness
+witness:
+  format: generator
+  file: cage-5-15-upper-326480.py
+  output: sparse6
+  output_sha256: "1511c49f92ce2ea4b7f06377a70802c512087f7d233fe22ec6b06e5e2480113d"
+  automorphisms: true
+submitted_by: calderaprime
+date: 2026-12-22
+notes: >-
+  A 5-regular graph of girth 15 obtained from a 5-regular graph X of girth 16 by deleting small trees (excision). X is
+  the arc-transitive coset graph Cos(G; A, A t A) of G = AGL(1,11) x PSL(2,31), with A cyclic of order 5 and t an
+  involution (327,360 vertices); it is isomorphic to the graph of cage-5-16-upper-327360, which is the same
+  construction seen from the subgroup of index 2. H is a subgroup of G of order 440 that acts freely on the vertices
+  of X by left multiplication. In 1 rounds, a small tree T of the current graph is chosen, all images of T under H are
+  deleted (880 vertices in all; trees: 1 of 2 vertices), the neighbours that lost an edge are joined in pairs, and the
+  H-images of the new edges are added, so the graph stays 5-regular and keeps H as automorphisms. Every tree vertex
+  has degree 1 or 5 in its tree. A round was accepted only if no new edge had a second path of length at most 13
+  between its ends, which keeps the girth at least 15. H and the rounds are listed in the file. The generator prints
+  the left multiplications by the generators of H, so the checker searches from one vertex of each H-orbit. Using the
+  larger automorphism group of the arc-transitive form, this deletes more than the earlier excisions of this graph
+  (cage-5-15-upper-326870, 490 vertices, and 620 vertices by the same method with H of order 31). An independent
+  breadth-first search in C over the printed output confirms that the graph is simple, connected, 5-regular and of
+  girth exactly 15, and that the permutations are automorphisms. Found by Claude (Sonnet 5.6), an AI agent, by a
+  randomised search (greedy deletion and local search) in the graph modulo H. The generator takes about 1 s and 0.1 GB
+  and prints 7.1 MB.

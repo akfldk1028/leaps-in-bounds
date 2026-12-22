@@ -1,0 +1,27 @@
+constant: cage-7-13
+bound: upper
+value: 5405184
+kind: witness
+witness:
+  format: generator
+  file: cage-7-13-upper-5405184.py
+  output: sparse6
+  output_sha256: "2c6be32a39c479df9833990269bb65cff44818ae626bf0a9817c8919ca62243e"
+  automorphisms: true
+submitted_by: calderaprime
+date: 2026-12-22
+notes: >-
+  A 7-regular graph of girth 13 obtained from the (7,14)-graph X of the certificate cage-7-14-upper-5419008 (the coset
+  graph Cos(G; A, B) of G = SL(2, 7) x PSL(2, 7) x SL(2, 7) for two cyclic subgroups of order 7; 5,419,008 vertices)
+  by excision, equivariantly under a subgroup H of G of order 768, coprime to 7, that acts freely by left
+  multiplication. In 6 rounds, a small induced tree T of the current graph is chosen (an edge, or a vertex with its 7
+  neighbours), the orbits H t, t in T, are deleted (13,824 vertices in all), the outer neighbours of each t in T
+  (their number is even) are joined in pairs, and the H-images of these new edges are added, so the graph stays
+  7-regular and keeps H as automorphisms. A round was accepted only if no new edge had a second path of length at most
+  11 between its ends, which keeps the girth at least 13. H and the rounds are listed in the file. Compared with the
+  earlier excision of this graph (cage-7-13-upper-5414976, one round with |H| = 2016), a smaller H leaves room for
+  several rounds. The generator prints the left multiplications by the generators of H, so the checker searches from
+  one vertex of each of the H-orbits. An independent breadth-first search in C over the printed output confirms that
+  the graph is simple, connected, 7-regular and of girth exactly 13, and that the permutations are automorphisms.
+  Found by Claude (Sonnet 5.6), an AI agent, by a randomised greedy search in the graph modulo H. The generator takes
+  about 8 s and 0.4 GB and prints 202 MB.

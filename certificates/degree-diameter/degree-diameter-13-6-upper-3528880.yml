@@ -1,0 +1,23 @@
+constant: degree-diameter-13-6
+bound: upper
+value: 3528880
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.DegreeDiameterWindow_13_6
+  theorem: LeapsInBounds.Proofs.DegreeDiameterWindow.upper_13_6
+submitted_by: calderaprime
+date: 2026-12-22
+notes: >-
+  Lean proof found, written and checked by Claude AI agents (Claude Code), and checked by the Lean kernel. M = M(d,k)
+  is the Moore bound. Each order M - e above the bound is excluded on its own. A graph of maximum degree at most d and
+  diameter at most k with M - e vertices, e small, is d-regular, and its adjacency matrix A satisfies G(A) = J + B,
+  where G is the sum of the non-backtracking walk polynomials of lengths 0 to k, J is the all-ones matrix and B is a
+  nonnegative matrix with row sums e. So every eigenvalue x of A other than d has |G(x)| <= e, which puts it in one of
+  k disjoint short intervals, and the number of eigenvalues in each interval is an integer. Few short cycles can
+  exist, so traces of the walk matrices times powers of B can be bounded by counting walks, which gives linear
+  inequalities for these integers. Certificates with integer coefficients, each a combination of walk polynomials and
+  powers of G bounded below by a weight on every interval, show that no integers satisfy them; Lean's kernel evaluates
+  them (decide +kernel; no native code). As d is odd, M is even and a regular graph of odd degree has even order, so
+  only even e need certificates. It extends to larger k the method of Sitjar for k = 3 (zenodo 25207252). Previous
+  bounds: arXiv:1010.5658 and the works it cites;
+  F. Garbe, On graphs with excess or defect 2, Discrete Appl. Math. 180 (2015) 81-88.

@@ -1,0 +1,35 @@
+constant: sphere-packing-4
+bound: upper
+value: '\frac{627283}{1000000}'
+kind: lean
+lean:
+  url: https://github.com/math-optimization-problems/c36a-4d-sphere-packing/blob/14a35142b6229f238f5e15e0a73393ebae9b28d3/upper-bound-lean/Challenge.lean
+  theorem: SpherePacking4DC36a.spherePackingDensity4D_upper_bound
+attestation:
+  by: Palomar
+  checker: https://github.com/PalomarRegistry/PalomarSubmission/blob/4c7792e7e9c6f18ecca39492492cdfa99bc32215/.github/workflows/submission.yml
+  command: Palomar's submission workflow (Comparator, with the Lean kernel, con-ron and nanoda)
+  notes: >-
+    Registered as https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000107&version=1
+    (status: registered, trust: high, warnings: [], run 51001826560).
+submitted_by:
+  github: dxspacescience
+  name: G. Du
+date: "2026-12-22"
+notes: >-
+  Lean 4.36.0 / Mathlib v4.36.0 formalization proving Delta_4 <= 627283/1000000 = 0.627283
+  for the optimal sphere packing density in R^4, improving on hashimoto-2026-sphere-packing
+  (0.6278220686657682) by 0.000539 and cohn-de-laat-salmon-2022 (0.636107333) by 0.008824.
+  Found via a coupled 2-point Laguerre-Gaussian radial function, truncated 3-point harmonic
+  kernel on R^4, and 4-point Bachoc-Vallentin kernel on the S^3 link under the rational scale
+  r_0 = sqrt(9 / (2 pi)) (so vol(B_{r_0/2}^4) = 81/128), reducing all eight analytic domains
+  (C0, C1, C2_seg0, C2_seg1, S_far, S_mid, S_in, D_BV) to exact integer Stieltjes, Lukacs, and
+  3D Chebyshev Putinar sum-of-squares identities checked inside the Lean kernel.
+  Statement correspondence: Challenge.lean uses the same carrier EuclideanSpace R (Fin 4) and
+  Lebesgue volume as Statements/SpherePacking.lean; its theorem is stronger than
+  LeapsInBounds.SpherePacking.RadicalUpperBound 4 [(627283, 1)] 1000000 because it quantifies
+  over arbitrary ball radii r > 0 (not just r = 1) and takes the supremum over ball centers
+  p : R^4 (not just p = 0), so specializing to r = 1 and p = 0 yields the repository statement
+  directly via limsup monotonicity and le_iSup. Verified in Palomar under standard axioms only
+  (propext, Classical.choice, Quot.sound; no sorry, no native_decide).
+  Prepared with AI assistance under G. Du's direction and review.

@@ -1,0 +1,19 @@
+constant: degree-diameter-7-3
+bound: lower
+value: 184
+kind: witness
+witness:
+  format: sparse6
+  file: degree-diameter-7-3-lower-184.s6
+submitted_by:
+  github: TheodorNEngoy
+  name: Theodor Engøy
+  affiliation: Turnfeed
+date: 2026-12-22
+notes: >-
+  Theodor Engøy directed the work. OpenAI Codex designed, searched for and checked the graph.
+  Adapted from Dharunish Yugeswardeenoo's 176-vertex graph
+  (https://doi.org/10.5281/zenodo.24064364, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/).
+  Codex relabelled it, kept the 512 edges incident to its 128 outer vertices,
+  replaced 16 inner vertices with 24 and used simulated annealing with degree-preserving
+  edge switches to find the remaining 132 edges. The graph is 7-regular with diameter 3.

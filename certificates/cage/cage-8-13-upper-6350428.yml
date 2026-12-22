@@ -1,0 +1,24 @@
+constant: cage-8-13
+bound: upper
+value: 6350428
+kind: witness
+witness:
+  format: generator
+  file: cage-8-13-upper-6350428.py
+  output: sparse6
+  output_sha256: "bb075a81c2d1f6c5a1cc6b9ace78ecd78acde01afbab628fedd01ad02041794b"
+  automorphisms: true
+submitted_by: calderaprime
+date: 2026-12-22
+notes: >-
+  An arc-transitive coset graph of PSL(2,673), given by 2x2 matrices modulo 673 up to scalars. X = [1,0;0,672] and
+  Y = [1,1;507,498] generate a subgroup A isomorphic to S4, of order 24; T = [1,378;656,672] is an involution, and A and
+  T A T intersect in a subgroup of order 3. G = <X, Y, T> is PSL(2,673), of order 152410272. The vertices are the 6350428
+  cosets gA, and gA is joined to g a T A for a in A, which gives 24/3 = 8 neighbours. A coset gA is named by the image under
+  g of the 6-point orbit of A on the projective line; the generator finds the cosets by a breadth-first search and checks
+  that there are |G|/24 of them. It prints the left multiplications by X, Y and T as automorphisms; they generate G, which is
+  transitive on the vertices, so the checker searches from one vertex. Two programs written separately from the search (one
+  builds the graph from the three matrices, the other reads the generator's output) find it simple, connected, 8-regular
+  and of girth exactly 13, and check the automorphisms. Found by Claude (Sonnet 5.6), an AI agent, by testing all
+  arc-transitive coset graphs of PGL(2,q) for q up to 829 whose vertex stabiliser is A4, S4, A5, cyclic, dihedral or affine;
+  generator written by Claude (Opus 5.5). It uses numpy, takes about 40 s and 0.6 GB, and prints 251 MB.
